@@ -1,0 +1,64 @@
+#root{
+  width: 100%;
+  height: 100%;
+}
+
+html,
+body{
+  width: 100%;
+  height: 100%;
+}
+
+body{
+  width: 100%;
+  height: 100%;
+}
+
+*{
+  margin: 0;
+  padding: 0;
+  font-family: cursive;
+  color: var(--text-color1);
+}
+
+body{
+  --background-color1: #e9ffe9;
+  --background-color2: #d4ffd4;
+  --background-color3: #baffba;
+  --background-color4: #9aff9a;
+  --background-color5: #7aff7a;
+  --border-color1: #55cc55;
+  --border-color2: #33aa33;
+  --text-color1: #003300;
+  --text-color2: #005500;
+  --input-color: #ffffff;
+  --button-color: #44cc44;
+}
+
+body.light{
+  --background-color1: #e9ffe9;
+  --background-color2: #d4ffd4;
+  --background-color3: #baffba;
+  --background-color4: #9aff9a;
+  --background-color5: #7aff7a;
+  --border-color1: #55cc55;
+  --border-color2: #33aa33;
+  --text-color1: #003300;
+  --text-color2: #005500;
+  --input-color: #ffffff;
+  --button-color: #44cc44;
+}
+
+body.dark{
+  --background-color1: #001a33;
+  --background-color2: #00264d;
+  --background-color3: #003366;
+  --background-color4: #004080;
+  --background-color5: #0059b3;
+  --border-color1: #3385ff;
+  --border-color2: #1a66ff;
+  --text-color1: #cce6ff;
+  --text-color2: #99ccff;
+  --input-color: #00264d;
+  --button-color: #1a75ff;
+}
